@@ -1,0 +1,9 @@
+DATOS: CC BY-SA 4.0
+
+Conjunto: Proyectos de Inversión Pública por departamento
+Fuente: Secretaría de Finanzas de Honduras (SEFIN)
+Ficha y descarga oficial: https://www.sefin.gob.hn/inversion-publica-dataset-3/
+Licencia indicada por la fuente: Creative Commons Atribución-CompartirIgual 4.0 Internacional
+Texto de la licencia: https://creativecommons.org/licenses/by-sa/4.0/deed.es
+
+El archivo Inversion2019.csv fue obtenido del conjunto publicado por SEFIN. Se conserva la atribución y la licencia CC BY-SA 4.0 para el conjunto y sus adaptaciones. Este aviso se refiere a los datos; el código tiene su propia licencia MIT en el archivo LICENSE.
